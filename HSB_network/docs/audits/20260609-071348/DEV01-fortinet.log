@@ -1,0 +1,183 @@
+Connecting to fortinet (192.168.1.1:22) as admin [type=fortinet] ...
+--- BANNER ---
+FortiGate-200F # 
+
+--- CMD: config global ---
+config global
+
+
+
+
+command parse error before 'global'
+
+Command fail. Return code 1
+
+
+
+FortiGate-200F # 
+
+--- CMD: get system status ---
+get system status
+
+
+Version: FortiGate-200F v7.4.12,build2902,260505 (GA.M)
+
+First GA patch build date: 230509
+
+Current Security Level: High
+
+Firmware Signature: certified
+
+Virus-DB: 93.07325(2026-06-08 13:31)
+
+Extended DB: 93.07325(2026-06-08 13:31)
+
+AV AI/ML Model: 4.04421(2026-06-08 13:45)
+
+IPS-DB: 6.00741(2015-12-01 02:30)
+
+IPS-ETDB: 6.00741(2015-12-01 02:30)
+
+APP-DB: 36.00231(2026-06-03 23:47)
+
+Proxy-IPS-DB: 6.00741(2015-12-01 02:30)
+
+Proxy-IPS-ETDB: 6.00741(2015-12-01 02:30)
+
+Proxy-APP-DB: 36.00231(2026-06-03 23:47)
+
+FMWP-DB: 26.00050(2026-05-15 10:48)
+
+IPS Malicious URL Database: 1.00001(2015-01-01 01:01)
+
+IoT-Detect: 0.00000(2022-08-17 17:31)
+
+OT-Detect-DB: 0.00000(2001-01-01 00:00)
+
+OT-Patch-DB: 0.00000(2001-01-01 00:00)
+
+OT-Threat-DB: 6.00741(2015-12-01 02:30)
+
+IPS-Engine: 7.00604(2026-04-13 22:28)
+
+Serial-Number: FG200FT924910234
+
+BIOS version: 05000102
+
+--More-- 
+         
+System Part-Number: P25129-07
+
+Log hard disk: Not available
+
+Hostname: FortiGate-200F
+
+Private Encryption: Disable
+
+Operation Mode: NAT
+
+Current virtual domain: root
+
+Max number of virtual domains: 10
+
+Virtual domains status: 1 in NAT mode, 0 in TP mode
+
+Virtual domain configuration: disable
+
+FIPS-CC mode: disable
+
+Current HA mode: standalone
+
+Branch point: 2902
+
+Release Version Information: GA
+
+FortiOS x86-64: Yes
+
+System time: Tue Jun  9 07:13:52 2026
+
+Last reboot reason: warm reboot
+
+
+
+FortiGate-200F # 
+
+--- CMD: get system performance status ---
+get system performance status
+
+
+CPU states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+
+CPU0 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+
+CPU1 states: 1% user 0% system 0% nice 99% idle 0% iowait 0% irq 0% softirq
+
+CPU2 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+
+CPU3 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+
+CPU4 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+
+CPU5 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+
+CPU6 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+
+CPU7 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+
+Memory: 8186824k total, 3449176k used (42.1%), 4326320k free (52.8%), 411328k freeable (5.1%)
+
+Average network usage: 58965 / 58965 kbps in 1 minute, 65882 / 65941 kbps in 10 minutes, 29072 / 29084 kbps in 30 minutes
+
+Maximal network usage: 62940 / 62942 kbps in 1 minute, 133216 / 133219 kbps in 10 minutes, 133216 / 133219 kbps in 30 minutes
+
+Average sessions: 3405 sessions in 1 minute, 3434 sessions in 10 minutes, 3440 sessions in 30 minutes
+
+Maximal sessions: 3530 sessions in 1 minute, 3645 sessions in 10 minutes, 3932 sessions in 30 minutes
+
+Average session setup rate: 43 sessions per second in last 1 minute, 44 sessions per second in last 10 minutes, 33 sessions per second in last 30 minutes
+
+Maximal session setup rate: 111 sessions per second in last 1 minute, 134 sessions per second in last 10 minutes, 189 sessions per second in last 30 minutes
+
+--More-- 
+         
+Average NPU sessions: 713 sessions in last 1 minute, 768 sessions in last 10 minutes, 746 sessions in last 30 minutes
+
+Maximal NPU sessions: 827 sessions in last 1 minute, 948 sessions in last 10 minutes, 990 sessions in last 30 minutes
+
+Average nTurbo sessions: 140 sessions in last 1 minute, 159 sessions in last 10 minutes, 147 sessions in last 30 minutes
+
+Maximal nTurbo sessions: 252 sessions in last 1 minute, 287 sessions in last 10 minutes, 411 sessions in last 30 minutes
+
+Virus caught: 0 total in 1 minute
+
+IPS attacks blocked: 0 total in 1 minute
+
+Uptime: 0 days,  14 hours,  29 minutes
+
+
+
+FortiGate-200F # 
+
+--- CMD: diagnose sys top-summary ---
+diagnose sys top-summary
+
+
+
+
+command parse error before 'top-summary'
+
+Command fail. Return code -61
+
+
+
+FortiGate-200F # 
+
+--- CMD: end ---
+end
+
+
+Unknown action 0
+
+
+
+FortiGate-200F # 

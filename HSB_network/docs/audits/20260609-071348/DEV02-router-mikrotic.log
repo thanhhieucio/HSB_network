@@ -1,0 +1,135 @@
+Connecting to Router Mikrotic (192.168.100.1:22) as admin [type=mikrotik] ...
+
+--- CMD: /system identity print ---
+  name: MikroTik
+
+
+
+
+--- CMD: /system resource print ---
+                   uptime: 3w3d15h15m50s
+
+                  version: 7.15.2 (stable)
+
+               build-time: 2024-06-26 11:42:37
+
+         factory-software: 7.15
+
+              free-memory: 3837.5MiB
+
+             total-memory: 4096.0MiB
+
+                      cpu: ARM64
+
+                cpu-count: 4
+
+            cpu-frequency: 2000MHz
+
+                 cpu-load: 2%
+
+           free-hdd-space: 106.8MiB
+
+          total-hdd-space: 128.0MiB
+
+  write-sect-since-reboot: 29167
+
+         write-sect-total: 31113
+
+               bad-blocks: 0.1%
+
+        architecture-name: arm64
+
+               board-name: CCR2004-16G-2S+
+
+                 platform: MikroTik
+
+
+
+
+--- CMD: /interface print ---
+Flags: X - DISABLED; R - RUNNING; S - SLAVE
+
+Columns: NAME, TYPE, ACTUAL-MTU, L2MTU, MAX-L2MTU, MAC-ADDRESS
+
+ #     NAME                     TYPE       ACTUA  L2MTU  MAX-  MAC-ADDRESS      
+
+ 0 X   ether1                   ether       1500   1596  9582  F4:1E:57:48:B7:69
+
+ 1  R  ether2                   ether       1500   1596  9582  F4:1E:57:48:B7:6A
+
+ 2  R  ether3                   ether       1500   1596  9582  F4:1E:57:48:B7:6B
+
+ 3  R  ether4_Leaseline_NetNam  ether       1500   1596  9582  F4:1E:57:48:B7:6C
+
+ 4  R  ether5_FTTH_NetNam       ether       1500   1596  9582  F4:1E:57:48:B7:6D
+
+ 5     ether6                   ether       1500   1596  9582  F4:1E:57:48:B7:6E
+
+ 6     ether7                   ether       1500   1596  9582  F4:1E:57:48:B7:6F
+
+ 7     ether8                   ether       1500   1596  9582  F4:1E:57:48:B7:70
+
+ 8     ether9                   ether       1500   1596  9582  F4:1E:57:48:B7:71
+
+ 9     ether10                  ether       1500   1596  9582  F4:1E:57:48:B7:72
+
+10     ether11                  ether       1500   1596  9582  F4:1E:57:48:B7:73
+
+11     ether12                  ether       1500   1596  9582  F4:1E:57:48:B7:74
+
+12  RS ether13                  ether       1500   1596  9582  F4:1E:57:48:B7:75
+
+13  RS ether14                  ether       1500   1596  9582  F4:1E:57:48:B7:76
+
+;;; INS
+
+14     ether15                  ether       1500   1596  9582  F4:1E:57:48:B7:77
+
+;;; B1
+
+15     ether16                  ether       1500   1596  9582  F4:1E:57:48:B7:78
+
+16     sfp-sfpplus1             ether       1500   1600  9586  F4:1E:57:48:B7:7A
+
+17     sfp-sfpplus2             ether       1500   1600  9586  F4:1E:57:48:B7:79
+
+18  R  bond-to-fw               bond        1500   1596        F4:1E:57:48:B7:75
+
+19  R  lo                       loopback   65536               00:00:00:00:00:00
+
+20 X   pppoe-out1               pppoe-out                                       
+
+;;; Viettel 18008119
+
+21  R  pppoe-out2               pppoe-out   1492                                
+
+;;; FPT
+
+22  R  pppoe-out3               pppoe-out   1492                                
+
+
+
+
+--- CMD: /ip address print ---
+Flags: X - DISABLED, D - DYNAMIC
+
+Columns: ADDRESS, NETWORK, INTERFACE
+
+#   ADDRESS            NETWORK          INTERFACE              
+
+0 X 192.168.1.1/24     192.168.1.0      ether16                
+
+1 X 192.168.2.1/24     192.168.2.0      ether15                
+
+2   101.96.122.185/26  101.96.122.128   ether5_FTTH_NetNam     
+
+3   119.17.206.186/29  119.17.206.184   ether4_Leaseline_NetNam
+
+4   192.168.100.1/30   192.168.100.0    bond-to-fw             
+
+5 D 27.72.89.8/32      203.113.138.192  pppoe-out2             
+
+6 D 42.119.154.42/32   113.22.0.133     pppoe-out3             
+
+
+

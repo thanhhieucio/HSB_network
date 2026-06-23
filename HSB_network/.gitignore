@@ -1,0 +1,5 @@
+.netdevices.env
+*.key
+*.pem
+id_rsa*
+backups/

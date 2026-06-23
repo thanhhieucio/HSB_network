@@ -1,0 +1,23 @@
+config firewall address
+edit "addr-firestore-goog"
+set type wildcard-fqdn
+set wildcard-fqdn "*.firestore.goog"
+next
+edit "addr-googleapis-com"
+set type wildcard-fqdn
+set wildcard-fqdn "*.googleapis.com"
+next
+end
+config firewall policy
+edit 100
+set dstaddr "addr-firestore-goog" "addr-googleapis-com"
+next
+end
+config firewall addrgrp
+delete "grp-firebase-firestore"
+end
+config firewall wildcard-fqdn custom
+delete "wc-firestore-goog"
+delete "wc-googleapis"
+end
+show firewall policy 100

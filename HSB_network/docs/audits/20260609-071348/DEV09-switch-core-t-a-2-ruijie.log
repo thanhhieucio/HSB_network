@@ -1,0 +1,35 @@
+Exception (client): Incompatible ssh peer (no acceptable host key)
+Traceback (most recent call last):
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2080, in run
+    self._handler_table[ptype](m)
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2200, in _negotiate_keys
+    self._parse_kex_init(m)
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2451, in _parse_kex_init
+    raise IncompatiblePeer(
+paramiko.ssh_exception.IncompatiblePeer: Incompatible ssh peer (no acceptable host key)
+
+Exception (client): Incompatible ssh peer (no acceptable host key)
+Traceback (most recent call last):
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2080, in run
+    self._handler_table[ptype](m)
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2200, in _negotiate_keys
+    self._parse_kex_init(m)
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2451, in _parse_kex_init
+    raise IncompatiblePeer(
+paramiko.ssh_exception.IncompatiblePeer: Incompatible ssh peer (no acceptable host key)
+
+Exception (client): Signature verification (ssh-rsa) failed.
+Traceback (most recent call last):
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 2072, in run
+    self.kex_engine.parse_next(ptype, m)
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\kex_ecdh_nist.py", line 53, in parse_next
+    return self._parse_kexecdh_reply(m)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\kex_ecdh_nist.py", line 138, in _parse_kexecdh_reply
+    self.transport._verify_key(K_S, sig)
+  File "C:\Users\HieuBT\AppData\Local\Programs\Python\Python312\Lib\site-packages\paramiko\transport.py", line 1856, in _verify_key
+    raise SSHException(
+paramiko.ssh_exception.SSHException: Signature verification (ssh-rsa) failed.
+
+Connecting to Switch Core Tòa 2 (Ruijie) (10.0.99.1:22) as admin [type=ruijie] ...
+ERROR: Signature verification (ssh-rsa) failed.

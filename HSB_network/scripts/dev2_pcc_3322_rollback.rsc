@@ -1,0 +1,6 @@
+/ip firewall mangle remove [find comment~"PCC-3322"]
+/ip route remove [find comment~"PCC-3322"]
+/routing table remove [find name=to_leaseline]
+/routing table remove [find name=to_viettel]
+/routing table remove [find name=to_ftth]
+/routing table remove [find name=to_fpt]

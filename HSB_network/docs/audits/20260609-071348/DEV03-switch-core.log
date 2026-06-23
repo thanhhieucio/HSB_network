@@ -1,0 +1,886 @@
+Connecting to Switch Core (10.0.9.1:22) as admin [type=cisco_ios] ...
+--- BANNER ---
+
+
+
+
+
+
+HSB-CORE-SWITCH#
+
+--- CMD: terminal length 0 ---
+terminal length 0
+
+HSB-CORE-SWITCH#
+
+--- CMD: show version | include IOS|uptime|Model ---
+show version | include IOS|uptime|Model
+
+Cisco IOS XE Software, Version 17.06.05
+
+Cisco IOS Software [Bengaluru], Catalyst L3 Switch Software (CAT9K_LITE_IOSXE), Version 17.6.5, RELEASE SOFTWARE (fc2)
+
+Cisco IOS-XE software, Copyright (c) 2005-2023 by cisco Systems, Inc.
+
+All rights reserved.  Certain components of Cisco IOS-XE software are
+
+documentation or "License Notice" file accompanying the IOS-XE software,
+
+or the applicable URL provided on the flyer accompanying the IOS-XE
+
+ROM: IOS-XE ROMMON
+
+HSB-CORE-SWITCH uptime is 3 weeks, 3 days, 15 hours, 11 minutes
+
+Model Revision Number              : C0
+
+Model Number                       : C9200L-48T-4G
+
+Switch Ports Model              SW Version        SW Image              Mode   
+
+*    1 52    C9200L-48T-4G      17.06.05          CAT9K_LITE_IOSXE      BUNDLE 
+
+HSB-CORE-SWITCH#
+
+--- CMD: show ip interface brief ---
+show ip interface brief
+
+Interface              IP-Address      OK? Method Status                Protocol
+
+Vlan1                  unassigned      YES NVRAM  up                    up      
+
+Vlan2                  10.0.2.1        YES NVRAM  up                    up      
+
+Vlan3                  10.0.3.1        YES NVRAM  up                    up      
+
+Vlan4                  10.0.4.1        YES NVRAM  up                    up      
+
+Vlan5                  10.0.5.1        YES NVRAM  up                    up      
+
+Vlan6                  10.0.10.1       YES NVRAM  up                    up      
+
+Vlan7                  172.16.0.1      YES NVRAM  up                    up      
+
+Vlan8                  10.0.12.1       YES NVRAM  up                    up      
+
+Vlan9                  10.0.9.1        YES NVRAM  up                    up      
+
+GigabitEthernet0/0     unassigned      YES NVRAM  administratively down down    
+
+GigabitEthernet1/0/1   unassigned      YES unset  up                    up      
+
+GigabitEthernet1/0/2   unassigned      YES unset  up                    up      
+
+GigabitEthernet1/0/3   unassigned      YES unset  up                    up      
+
+GigabitEthernet1/0/4   unassigned      YES unset  up                    up      
+
+GigabitEthernet1/0/5   unassigned      YES unset  up                    up      
+
+GigabitEthernet1/0/6   unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/7   unassigned      YES unset  up                    up      
+
+GigabitEthernet1/0/8   unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/9   unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/10  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/11  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/12  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/13  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/14  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/15  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/16  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/17  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/18  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/19  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/20  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/21  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/22  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/23  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/24  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/25  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/26  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/27  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/28  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/29  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/30  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/31  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/32  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/33  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/34  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/35  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/36  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/37  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/38  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/39  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/40  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/41  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/42  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/43  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/44  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/45  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/46  unassigned      YES unset  down                  down    
+
+GigabitEthernet1/0/47  unassigned      YES manual up                    up      
+
+GigabitEthernet1/0/48  unassigned      YES manual up                    up      
+
+GigabitEthernet1/1/1   unassigned      YES unset  down                  down    
+
+GigabitEthernet1/1/2   unassigned      YES unset  down                  down    
+
+GigabitEthernet1/1/3   unassigned      YES unset  down                  down    
+
+GigabitEthernet1/1/4   unassigned      YES unset  down                  down    
+
+Port-channel10         192.168.1.2     YES NVRAM  up                    up      
+
+HSB-CORE-SWITCH#
+
+--- CMD: show cdp neighbors detail ---
+show cdp neighbors detail
+
+-------------------------
+
+Device ID: SW-ACCESS-01
+
+Entry address(es): 
+
+  IP address: 10.0.9.3
+
+  IPv6 address: FE80::92E9:5EFF:FEA2:E634  (link-local)
+
+Platform: Cisco CBS220-48T-4G (PID:CBS220-48T-4G),  Capabilities: Switch IGMP 
+
+Interface: GigabitEthernet1/0/1,  Port ID (outgoing port): gi1
+
+Holdtime : 123 sec
+
+
+
+Version :
+
+2.0.1.5
+
+
+
+advertisement version: 2
+
+Native VLAN: 9
+
+Duplex: full
+
+Management address(es): 
+
+  IP address: 10.0.9.3
+
+
+
+-------------------------
+
+Device ID: SW-ACCESS-02
+
+Entry address(es): 
+
+  IP address: 10.0.9.4
+
+  IPv6 address: FE80::92E9:5EFF:FEA3:71F  (link-local)
+
+Platform: Cisco CBS220-48T-4G (PID:CBS220-48T-4G),  Capabilities: Switch IGMP 
+
+Interface: GigabitEthernet1/0/2,  Port ID (outgoing port): gi1
+
+Holdtime : 130 sec
+
+
+
+Version :
+
+2.0.1.5
+
+
+
+advertisement version: 2
+
+Native VLAN: 9
+
+Duplex: full
+
+Management address(es): 
+
+  IP address: 10.0.9.4
+
+
+
+-------------------------
+
+Device ID: SW-ACCESS-03
+
+Entry address(es): 
+
+  IP address: 10.0.9.5
+
+  IPv6 address: FE80::865A:3EFF:FE46:F198  (link-local)
+
+Platform: Cisco CBS220-48T-4G (PID:CBS220-48T-4G),  Capabilities: Switch IGMP 
+
+Interface: GigabitEthernet1/0/3,  Port ID (outgoing port): gi1
+
+Holdtime : 121 sec
+
+
+
+Version :
+
+2.0.1.5
+
+
+
+advertisement version: 2
+
+Native VLAN: 9
+
+Duplex: full
+
+Management address(es): 
+
+  IP address: 10.0.9.5
+
+
+
+-------------------------
+
+Device ID: MikroTik
+
+Entry address(es): 
+
+  IP address: 192.168.88.1
+
+Platform: MikroTik,  Capabilities: Router 
+
+Interface: GigabitEthernet1/0/4,  Port ID (outgoing port): bridge/ether24
+
+Holdtime : 97 sec
+
+
+
+Version :
+
+7.18.2 (stable) 2025-03-11 11:59:04
+
+
+
+advertisement version: 1
+
+
+
+
+
+Total cdp entries displayed : 4
+
+HSB-CORE-SWITCH#
+
+--- CMD: show arp ---
+show arp
+
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+
+Internet  10.0.2.1                -   88fc.5dd8.0277  ARPA   Vlan2
+
+Internet  10.0.2.2               14   548c.812c.6a6f  ARPA   Vlan2
+
+Internet  10.0.2.10               2   d849.2fe4.510e  ARPA   Vlan2
+
+Internet  10.0.2.33               0   5cd5.b557.d019  ARPA   Vlan2
+
+Internet  10.0.2.37               0   2088.10b0.ce70  ARPA   Vlan2
+
+Internet  10.0.2.39               0   6c2b.59e5.0d82  ARPA   Vlan2
+
+Internet  10.0.2.41               6   5cd5.b59a.a629  ARPA   Vlan2
+
+Internet  10.0.2.65              17   1c1b.0d04.f76c  ARPA   Vlan2
+
+Internet  10.0.2.84               2   04d4.c46a.a1fc  ARPA   Vlan2
+
+Internet  10.0.2.86               0   000c.296f.1d7c  ARPA   Vlan2
+
+Internet  10.0.2.97               0   04d4.c46a.9b60  ARPA   Vlan2
+
+Internet  10.0.2.98              26   00bb.c174.a411  ARPA   Vlan2
+
+Internet  10.0.2.162             50   7456.3c2e.cc91  ARPA   Vlan2
+
+Internet  10.0.2.177             39   10ff.e00c.9282  ARPA   Vlan2
+
+Internet  10.0.2.190             10   7456.3c09.56ce  ARPA   Vlan2
+
+Internet  10.0.2.228             49   00e0.4c70.c0a1  ARPA   Vlan2
+
+Internet  10.0.2.229             13   7456.3c06.ab41  ARPA   Vlan2
+
+Internet  10.0.3.1                -   88fc.5dd8.0267  ARPA   Vlan3
+
+Internet  10.0.3.39             250   7438.b7f8.34ed  ARPA   Vlan3
+
+Internet  10.0.4.1                -   88fc.5dd8.0257  ARPA   Vlan4
+
+Internet  10.0.4.31              21   7c88.99c0.23b5  ARPA   Vlan4
+
+Internet  10.0.4.32              88   bcfd.0c1c.5010  ARPA   Vlan4
+
+Internet  10.0.4.44               0   e09d.136e.2cae  ARPA   Vlan4
+
+Internet  10.0.4.54               0   e2fc.f584.52af  ARPA   Vlan4
+
+Internet  10.0.5.1                -   88fc.5dd8.0247  ARPA   Vlan5
+
+Internet  10.0.9.1                -   88fc.5dd8.0270  ARPA   Vlan9
+
+Internet  10.0.9.3               17   90e9.5ea2.e634  ARPA   Vlan9
+
+Internet  10.0.9.4               24   90e9.5ea3.071f  ARPA   Vlan9
+
+Internet  10.0.9.5              209   845a.3e46.f198  ARPA   Vlan9
+
+Internet  10.0.9.6                0   1449.bc46.87d1  ARPA   Vlan9
+
+Internet  10.0.9.64               1   18c0.4d18.a403  ARPA   Vlan9
+
+Internet  10.0.10.1               -   88fc.5dd8.0277  ARPA   Vlan6
+
+Internet  10.0.10.137             2   4e95.edb0.157d  ARPA   Vlan6
+
+Internet  10.0.10.138            10   e2d8.84f1.0e7e  ARPA   Vlan6
+
+Internet  10.0.10.140             1   863d.4249.c848  ARPA   Vlan6
+
+Internet  10.0.10.141             1   9c28.f76a.83da  ARPA   Vlan6
+
+Internet  10.0.11.210             4   def5.c335.e13e  ARPA   Vlan6
+
+Internet  10.0.12.1               -   88fc.5dd8.0266  ARPA   Vlan8
+
+Internet  172.16.0.1              -   88fc.5dd8.0267  ARPA   Vlan7
+
+Internet  172.16.0.2              0   c4b2.5b58.842f  ARPA   Vlan7
+
+Internet  172.16.0.5              1   c4b2.5b58.8add  ARPA   Vlan7
+
+Internet  172.16.0.6              0   c4b2.5b58.e37a  ARPA   Vlan7
+
+Internet  172.16.0.7              0   7085.6c96.ef66  ARPA   Vlan7
+
+Internet  172.16.0.8              0   c4b2.5b58.e807  ARPA   Vlan7
+
+Internet  172.16.0.9              0   7085.6c93.a32f  ARPA   Vlan7
+
+Internet  172.16.0.11             1   68d7.9a36.e232  ARPA   Vlan7
+
+Internet  172.16.0.12             0   9cce.8815.9e89  ARPA   Vlan7
+
+Internet  172.16.0.13             0   9cce.8805.24bd  ARPA   Vlan7
+
+Internet  172.16.0.14             0   c4b2.5b58.e8a2  ARPA   Vlan7
+
+Internet  172.16.0.15             0   c4b2.5b58.8ef2  ARPA   Vlan7
+
+Internet  172.16.0.16             0   c4b2.5b58.8529  ARPA   Vlan7
+
+Internet  172.16.0.17             0   7085.6c96.ed13  ARPA   Vlan7
+
+Internet  172.16.0.21             0   c4b2.5b58.eadc  ARPA   Vlan7
+
+Internet  172.16.0.23             0   7085.6c93.a785  ARPA   Vlan7
+
+Internet  172.16.0.27             0   9cce.8805.2472  ARPA   Vlan7
+
+Internet  172.16.0.28             0   7085.6c96.e859  ARPA   Vlan7
+
+Internet  172.16.0.29             0   7085.6c96.ef5c  ARPA   Vlan7
+
+Internet  172.16.0.30             0   7085.6c96.e84f  ARPA   Vlan7
+
+Internet  172.16.0.31             0   c4b2.5b58.e9fb  ARPA   Vlan7
+
+Internet  172.16.0.32             0   7085.6c96.ec69  ARPA   Vlan7
+
+Internet  172.16.0.33             0   7085.6c96.e89f  ARPA   Vlan7
+
+Internet  172.16.0.36             0   7085.6c96.e5cf  ARPA   Vlan7
+
+Internet  172.16.0.45           189   18e8.29fd.476d  ARPA   Vlan7
+
+Internet  172.16.0.46             0   2870.4e3f.bf6d  ARPA   Vlan7
+
+Internet  172.16.0.49             0   2870.4e3f.b241  ARPA   Vlan7
+
+Internet  172.16.0.69             6   6e9b.0eb7.f19b  ARPA   Vlan7
+
+Internet  172.16.0.112            0   08ed.ed69.23c5  ARPA   Vlan7
+
+Internet  172.16.0.113            0   08ed.ed5f.741a  ARPA   Vlan7
+
+Internet  172.16.0.114            0   08ed.ed5f.71ee  ARPA   Vlan7
+
+Internet  172.16.0.116            0   08ed.ed5f.72d3  ARPA   Vlan7
+
+Internet  172.16.0.117            0   08ed.ed66.f3c6  ARPA   Vlan7
+
+Internet  172.16.0.118            0   08ed.ed5f.706d  ARPA   Vlan7
+
+Internet  172.16.0.119            0   08ed.ed5f.75a5  ARPA   Vlan7
+
+Internet  172.16.0.122            0   08ed.ed5f.706f  ARPA   Vlan7
+
+Internet  172.16.0.207            0   e465.64ee.472f  ARPA   Vlan7
+
+Internet  172.16.0.208            0   e465.64ee.4810  ARPA   Vlan7
+
+Internet  172.16.1.12             0   2452.6a22.494e  ARPA   Vlan7
+
+Internet  172.16.6.48            12   d8b3.2fc4.0c2b  ARPA   Vlan7
+
+Internet  172.16.6.216            0   Incomplete      ARPA   
+
+Internet  172.16.7.78             0   Incomplete      ARPA   
+
+Internet  172.16.9.3              0   50e5.38ad.d766  ARPA   Vlan7
+
+Internet  172.16.9.4              1   50e5.38ad.d6f9  ARPA   Vlan7
+
+Internet  172.16.9.5              0   50e5.38ad.d6fb  ARPA   Vlan7
+
+Internet  172.16.12.149           0   bcfc.e78c.dcc7  ARPA   Vlan7
+
+Internet  172.16.15.185           0   Incomplete      ARPA   
+
+Internet  172.16.16.89            0   e465.64ee.57bd  ARPA   Vlan7
+
+Internet  172.16.16.196          30   9286.e44f.a737  ARPA   Vlan7
+
+Internet  172.16.22.103           1   f44e.e3e3.777c  ARPA   Vlan7
+
+Internet  172.16.30.56           52   18d6.c7a0.bcde  ARPA   Vlan7
+
+Internet  172.16.33.119          14   eadb.e56c.1fb0  ARPA   Vlan7
+
+Internet  172.16.34.85            0   Incomplete      ARPA   
+
+Internet  172.16.35.155           2   08d2.3e06.1ec7  ARPA   Vlan7
+
+Internet  172.16.35.182         205   f8ed.fc82.7f7b  ARPA   Vlan7
+
+Internet  172.16.35.210          69   bcfd.0ceb.5e3e  ARPA   Vlan7
+
+Internet  172.16.35.242         229   8a7d.5536.bbdc  ARPA   Vlan7
+
+Internet  172.16.35.244         140   468f.5b6f.b12c  ARPA   Vlan7
+
+Internet  172.16.35.245         133   6274.60e7.dc05  ARPA   Vlan7
+
+Internet  172.16.35.246          23   c2f9.9879.b051  ARPA   Vlan7
+
+Internet  172.16.35.247           0   469a.c3f2.11ef  ARPA   Vlan7
+
+Internet  172.16.35.248          58   0a3f.6aaf.be0f  ARPA   Vlan7
+
+Internet  172.16.35.250           0   4ec5.aa2c.fe20  ARPA   Vlan7
+
+Internet  172.16.35.251          53   66ff.c754.adeb  ARPA   Vlan7
+
+Internet  172.16.35.252           9   b24a.cb09.060b  ARPA   Vlan7
+
+Internet  172.16.35.253          42   926c.93a6.4231  ARPA   Vlan7
+
+Internet  172.16.35.254          14   a210.8f79.c0a9  ARPA   Vlan7
+
+Internet  172.16.35.255          39   3270.d99f.8072  ARPA   Vlan7
+
+Internet  172.16.36.0            34   c66a.5792.e49c  ARPA   Vlan7
+
+Internet  172.16.36.1            36   12f4.692e.1209  ARPA   Vlan7
+
+Internet  172.16.36.2            35   9695.49e9.0398  ARPA   Vlan7
+
+Internet  172.16.36.3             2   5689.745a.532e  ARPA   Vlan7
+
+Internet  172.16.36.4             3   0ea5.d4ad.006d  ARPA   Vlan7
+
+Internet  172.16.36.5             9   124f.0e6a.1981  ARPA   Vlan7
+
+Internet  172.16.36.6             7   5a3e.910f.2a3c  ARPA   Vlan7
+
+Internet  172.16.36.7             7   c668.caed.a117  ARPA   Vlan7
+
+Internet  172.16.36.8             5   aaf6.5e98.654f  ARPA   Vlan7
+
+Internet  172.16.36.9             1   a233.df6b.29b8  ARPA   Vlan7
+
+Internet  172.16.36.10            0   bae0.94c2.1ffc  ARPA   Vlan7
+
+Internet  172.16.36.11            0   46c6.1062.6c13  ARPA   Vlan7
+
+Internet  172.16.41.140           0   Incomplete      ARPA   
+
+Internet  172.16.79.200          37   5414.f381.fb37  ARPA   Vlan7
+
+Internet  192.168.1.1            10   483a.0252.8ff4  ARPA   Port-channel10
+
+Internet  192.168.1.2             -   88fc.5dd8.0270  ARPA   Port-channel10
+
+Internet  192.168.88.1          176   04f4.1c37.bb0c  ARPA   Vlan7
+
+Internet  192.168.88.254          -   88fc.5dd8.0267  ARPA   Vlan7
+
+HSB-CORE-SWITCH#
+
+--- CMD: show ip dhcp binding ---
+show ip dhcp binding
+
+Bindings from all pools not associated with VRF:
+
+IP address      Client-ID/ 		Lease expiration 	Type       State      Interface
+
+		Hardware address/
+
+		User name
+
+10.0.2.33       5cd5.b557.d019          Jun 09 2026 02:27 AM    Automatic  Active     Vlan2
+
+10.0.2.37       0120.8810.b0ce.70       Jun 09 2026 12:13 AM    Automatic  Active     Vlan2
+
+10.0.2.39       016c.2b59.e50d.82       Jun 09 2026 12:35 AM    Automatic  Active     Vlan2
+
+10.0.2.65       011c.1b0d.04f7.6c       Jun 09 2026 12:00 AM    Automatic  Active     Vlan2
+
+10.0.2.84       0104.d4c4.6aa1.fc       Jun 09 2026 12:57 AM    Automatic  Active     Vlan2
+
+10.0.2.97       0104.d4c4.6a9b.60       Jun 09 2026 02:27 AM    Automatic  Active     Vlan2
+
+10.0.2.162      0174.563c.2ecc.91       Jun 09 2026 02:28 AM    Automatic  Active     Vlan2
+
+10.0.2.177      0110.ffe0.0c92.82       Jun 09 2026 02:39 AM    Automatic  Active     Vlan2
+
+10.0.2.190      0174.563c.0956.ce       Jun 09 2026 02:27 AM    Automatic  Active     Vlan2
+
+10.0.2.228      0100.e04c.70c0.a1       Jun 09 2026 02:30 AM    Automatic  Active     Vlan2
+
+10.0.2.229      0174.563c.06ab.41       Jun 09 2026 02:47 AM    Automatic  Active     Vlan2
+
+10.0.4.31       017c.8899.c023.b5       Jun 09 2026 02:58 AM    Automatic  Active     Vlan4
+
+10.0.4.32       01bc.fd0c.1c50.10       Jun 08 2026 07:30 PM    Automatic  Active     Vlan4
+
+10.0.4.44       01e0.9d13.6e2c.ae       Jun 09 2026 02:03 AM    Automatic  Active     Vlan4
+
+10.0.4.54       01e2.fcf5.8452.af       Jun 09 2026 03:05 AM    Automatic  Active     Vlan4
+
+10.0.9.64       0118.c04d.18a4.03       Jun 09 2026 03:04 AM    Automatic  Active     Vlan9
+
+10.0.10.137     014e.95ed.b015.7d       Jun 08 2026 07:48 PM    Automatic  Active     Vlan6
+
+10.0.10.138     01e2.d884.f10e.7e       Jun 08 2026 07:39 PM    Automatic  Active     Vlan6
+
+10.0.10.140     0186.3d42.49c8.48       Jun 08 2026 07:47 PM    Automatic  Active     Vlan6
+
+10.0.10.141     019c.28f7.6a83.da       Jun 08 2026 07:48 PM    Automatic  Active     Vlan6
+
+10.0.11.210     01de.f5c3.35e1.3e       Jun 08 2026 07:30 PM    Automatic  Active     Vlan6
+
+172.16.0.2      c4b2.5b58.842f          Jun 08 2026 11:49 PM    Automatic  Active     Vlan7
+
+172.16.0.5      c4b2.5b58.8add          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.6      c4b2.5b58.e37a          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.7      7085.6c96.ef66          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.8      c4b2.5b58.e807          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.9      7085.6c93.a32f          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.11     0168.d79a.36e2.32       Jun 09 2026 01:13 AM    Automatic  Active     Vlan7
+
+172.16.0.12     9cce.8815.9e89          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.13     9cce.8805.24bd          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.14     c4b2.5b58.e8a2          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.15     c4b2.5b58.8ef2          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.16     c4b2.5b58.8529          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.17     7085.6c96.ed13          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.21     c4b2.5b58.eadc          Jun 09 2026 12:11 AM    Automatic  Active     Vlan7
+
+172.16.0.23     7085.6c93.a785          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.27     9cce.8805.2472          Jun 09 2026 01:12 AM    Automatic  Active     Vlan7
+
+172.16.0.28     7085.6c96.e859          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.29     7085.6c96.ef5c          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.30     7085.6c96.e84f          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.31     c4b2.5b58.e9fb          Jun 08 2026 11:54 PM    Automatic  Active     Vlan7
+
+172.16.0.32     7085.6c96.ec69          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.33     7085.6c96.e89f          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.36     7085.6c96.e5cf          Jun 08 2026 11:45 PM    Automatic  Active     Vlan7
+
+172.16.0.45     0118.e829.fd47.6d       Jun 09 2026 12:11 AM    Automatic  Active     Vlan7
+
+172.16.0.46     0128.704e.3fbf.6d       Jun 09 2026 12:11 AM    Automatic  Active     Vlan7
+
+172.16.0.49     0128.704e.3fb2.41       Jun 09 2026 12:11 AM    Automatic  Active     Vlan7
+
+172.16.0.69     6e9b.0eb7.f19b          Jun 09 2026 03:19 AM    Automatic  Active     Vlan7
+
+172.16.0.207    01e4.6564.ee47.2f       Jun 09 2026 02:03 AM    Automatic  Active     Vlan7
+
+172.16.0.208    01e4.6564.ee48.10       Jun 09 2026 02:04 AM    Automatic  Active     Vlan7
+
+172.16.6.48     01d8.b32f.c40c.2b       Jun 09 2026 03:05 AM    Automatic  Active     Vlan7
+
+172.16.16.89    01e4.6564.ee57.bd       Jun 09 2026 01:14 AM    Automatic  Active     Vlan7
+
+172.16.16.196   0192.86e4.4fa7.37       Jun 09 2026 03:01 AM    Automatic  Active     Vlan7
+
+172.16.22.103   01f4.4ee3.e377.7c       Jun 09 2026 01:27 AM    Automatic  Active     Vlan7
+
+172.16.30.56    0118.d6c7.a0bc.de       Jun 08 2026 11:32 PM    Automatic  Active     Vlan7
+
+172.16.33.119   01ea.dbe5.6c1f.b0       Jun 08 2026 11:40 PM    Automatic  Active     Vlan7
+
+172.16.35.155   0108.d23e.061e.c7       Jun 09 2026 12:54 AM    Automatic  Active     Vlan7
+
+172.16.35.182   01f8.edfc.827f.7b       Jun 08 2026 11:54 PM    Automatic  Active     Vlan7
+
+172.16.35.210   01bc.fd0c.eb5e.3e       Jun 09 2026 01:35 AM    Automatic  Active     Vlan7
+
+172.16.35.237   01ba.67b3.4baa.e6       Jun 08 2026 08:02 PM    Automatic  Active     Vlan7
+
+172.16.35.238   0122.4bbc.1d97.c3       Jun 08 2026 08:24 PM    Automatic  Active     Vlan7
+
+172.16.35.240   0162.b85f.c619.62       Jun 08 2026 10:02 PM    Automatic  Active     Vlan7
+
+172.16.35.241   01aa.67e9.8e00.61       Jun 08 2026 10:16 PM    Automatic  Active     Vlan7
+
+172.16.35.242   018a.7d55.36bb.dc       Jun 08 2026 11:30 PM    Automatic  Active     Vlan7
+
+172.16.35.244   0146.8f5b.6fb1.2c       Jun 09 2026 12:59 AM    Automatic  Active     Vlan7
+
+172.16.35.245   0162.7460.e7dc.05       Jun 09 2026 01:06 AM    Automatic  Active     Vlan7
+
+172.16.35.246   01c2.f998.79b0.51       Jun 09 2026 02:56 AM    Automatic  Active     Vlan7
+
+172.16.35.247   0146.9ac3.f211.ef       Jun 09 2026 02:11 AM    Automatic  Active     Vlan7
+
+172.16.35.248   010a.3f6a.afbe.0f       Jun 09 2026 02:21 AM    Automatic  Active     Vlan7
+
+172.16.35.250   014e.c5aa.2cfe.20       Jun 09 2026 02:24 AM    Automatic  Active     Vlan7
+
+172.16.35.251   0166.ffc7.54ad.eb       Jun 09 2026 02:24 AM    Automatic  Active     Vlan7
+
+172.16.35.252   01b2.4acb.0906.0b       Jun 09 2026 03:04 AM    Automatic  Active     Vlan7
+
+172.16.35.253   0192.6c93.a642.31       Jun 09 2026 02:36 AM    Automatic  Active     Vlan7
+
+172.16.35.254   01a2.108f.79c0.a9       Jun 09 2026 03:04 AM    Automatic  Active     Vlan7
+
+172.16.35.255   0132.70d9.9f80.72       Jun 09 2026 02:40 AM    Automatic  Active     Vlan7
+
+172.16.36.0     01c6.6a57.92e4.9c       Jun 09 2026 02:44 AM    Automatic  Active     Vlan7
+
+172.16.36.1     0112.f469.2e12.09       Jun 09 2026 02:43 AM    Automatic  Active     Vlan7
+
+172.16.36.2     0196.9549.e903.98       Jun 09 2026 02:43 AM    Automatic  Active     Vlan7
+
+172.16.36.3     0156.8974.5a53.2e       Jun 09 2026 03:04 AM    Automatic  Active     Vlan7
+
+172.16.36.4     010e.a5d4.ad00.6d       Jun 09 2026 02:59 AM    Automatic  Active     Vlan7
+
+172.16.36.5     0112.4f0e.6a19.81       Jun 09 2026 03:09 AM    Automatic  Active     Vlan7
+
+172.16.36.6     015a.3e91.0f2a.3c       Jun 09 2026 03:12 AM    Automatic  Active     Vlan7
+
+172.16.36.7     01c6.68ca.eda1.17       Jun 09 2026 03:12 AM    Automatic  Active     Vlan7
+
+172.16.36.8     01aa.f65e.9865.4f       Jun 09 2026 03:14 AM    Automatic  Active     Vlan7
+
+172.16.36.9     01a2.33df.6b29.b8       Jun 09 2026 03:18 AM    Automatic  Active     Vlan7
+
+172.16.36.10    01ba.e094.c21f.fc       Jun 09 2026 03:19 AM    Automatic  Active     Vlan7
+
+172.16.36.11    0146.c610.626c.13       Jun 09 2026 03:19 AM    Automatic  Active     Vlan7
+
+172.16.79.200   0154.14f3.81fb.37       Jun 09 2026 02:27 AM    Automatic  Active     Vlan7
+
+HSB-CORE-SWITCH#
+
+--- CMD: show mac address-table count ---
+show mac address-table count
+
+Mac Entries for Vlan 1:
+
+---------------------------
+
+Dynamic Address Count  : 0
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 1
+
+
+
+Mac Entries for Vlan 2:
+
+---------------------------
+
+Dynamic Address Count  : 13
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 14
+
+
+
+Mac Entries for Vlan 3:
+
+---------------------------
+
+Dynamic Address Count  : 0
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 1
+
+
+
+Mac Entries for Vlan 4:
+
+---------------------------
+
+Dynamic Address Count  : 2
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 3
+
+
+
+Mac Entries for Vlan 5:
+
+---------------------------
+
+Dynamic Address Count  : 0
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 1
+
+
+
+Mac Entries for Vlan 6:
+
+---------------------------
+
+Dynamic Address Count  : 6
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 7
+
+
+
+Mac Entries for Vlan 7:
+
+---------------------------
+
+Dynamic Address Count  : 62
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 63
+
+
+
+Mac Entries for Vlan 8:
+
+---------------------------
+
+Dynamic Address Count  : 0
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 1
+
+
+
+Mac Entries for Vlan 9:
+
+---------------------------
+
+Dynamic Address Count  : 5
+
+Static  Address Count  : 1
+
+Total Mac Addresses    : 6
+
+
+
+Total Dynamic Address Count  : 88
+
+Total Static  Address Count  : 9
+
+Total Mac Address In Use     : 97
+
+Total Mac Address Space Available: 16284
+
+
+
+HSB-CORE-SWITCH#

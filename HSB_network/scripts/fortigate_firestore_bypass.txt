@@ -1,0 +1,29 @@
+config firewall wildcard-fqdn custom
+edit "wc-firestore-goog"
+set wildcard-fqdn "*.firestore.goog"
+next
+edit "wc-googleapis"
+set wildcard-fqdn "*.googleapis.com"
+next
+end
+config firewall addrgrp
+edit "grp-firebase-firestore"
+set member "wc-firestore-goog" "wc-googleapis"
+next
+end
+config firewall policy
+edit 100
+set name "Bypass_UTM_Firestore_Staff"
+set srcintf "LAG_Switch01"
+set dstintf "LAG_Mikrotik"
+set action accept
+set srcaddr "Staff_Toa_1"
+set dstaddr "grp-firebase-firestore"
+set schedule "always"
+set service "HTTPS" "HTTP"
+set utm-status disable
+set logtraffic all
+set comments "Bypass UTM for Firestore MongoDB-API dev fix 2026-06-12"
+next
+move 100 before 15
+end

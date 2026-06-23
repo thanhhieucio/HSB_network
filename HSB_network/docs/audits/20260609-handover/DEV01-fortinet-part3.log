@@ -1,0 +1,1706 @@
+Connecting to fortinet (192.168.1.1:22) as admin [type=fortinet] ...
+--- BANNER ---
+FortiGate-200F # 
+
+--- CMD: show full-configuration firewall policy ---
+show full-configuration firewall policy
+config firewall policy
+    edit 17
+        set status enable
+        set name "Allow_Camera_AI_To_Server_Camera_AI"
+        set uuid 8314d314-b470-51f0-bb90-ad6ac9be8405
+        set srcintf "LAG_Switch01"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Student_T1"
+        set dstaddr "Server_Camera_AI"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+--More--                  set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status disable
+        set inspection-mode flow
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "no-inspection"
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+--More--                  set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+--More--                  set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 20
+        set status enable
+        set name "Allow_Printer_to_Internet"
+        set uuid a69b9544-47a4-51f1-1111-46a3a079d497
+        set srcintf "LAG_Switch01"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Printer"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+--More--                  set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status disable
+        set inspection-mode flow
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "no-inspection"
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+--More--                  set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments " (Copy of Allow_Camera_AI_To_Server_Camera_AI) (Copy of )"
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+--More--                  set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 15
+        set status enable
+        set name "Allow_Staff_T1_To_Internet"
+        set uuid f0a931d4-b08f-51f0-47bd-45710b026e1a
+        set srcintf "LAG_Switch01"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Staff_Toa_1"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+--More--                  unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status disable
+        set inspection-mode flow
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+--More--                  set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+--More--                  set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 11
+        set status enable
+        set name "Alllow_Staff_To_Server"
+        set uuid ff242862-af23-51f0-1552-f1447e381699
+        set srcintf "LAG_Switch01"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Staff_Toa_1"
+--More--                  set dstaddr "Server_HSB"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+--More--                  set webfilter-profile ''
+        set dnsfilter-profile ''
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list ''
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+--More--                  set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+--More--                  set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 10
+        set status enable
+        set name "Allow_Student_T1_To_Internet"
+        set uuid a78e7eaa-af1d-51f0-2a11-2bbc2f6b5a8f
+        set srcintf "LAG_Switch01"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Wifi_Student_T1" "Wifi_Guest_T1" "Wifi_Student_T1_02"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+--More--                  set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+--More--                  set ips-sensor ''
+        set application-list "Deny_Student"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+--More--                  set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+--More--              next
+    edit 16
+        set status enable
+        set name "Deny_Student_To_WebGUI_FW"
+        set uuid c6a68474-b3b2-51f0-6a80-14d1b80dbc19
+        set srcintf "LAG_Switch01"
+        set dstintf "LAG_Mikrotik"
+        set action deny
+        set ztna-status disable
+        set srcaddr "Wifi_Student_T1" "Wifi_Student_T1_02" "Wifi_Guest_T1"
+        set dstaddr "FG200F IP"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "Web Access"
+--More--                  set tos-mask 0x00
+        set anti-replay enable
+        set logtraffic all
+        set logtraffic-start disable
+        set np-acceleration enable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set natip 0.0.0.0 0.0.0.0
+        set match-vip enable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+--More--                  set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set send-deny-packet disable
+    next
+    edit 1
+        set status enable
+        set name "Allow_Building01_ To_Internet"
+        set uuid 703946e0-769e-51f0-9cbd-bea15c6da1b0
+        set srcintf "LAG_Switch01"
+        set dstintf "LAG_Mikrotik"
+        set action deny
+        set ztna-status disable
+        set srcaddr "all"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+--More--                  unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set logtraffic disable
+        set logtraffic-start disable
+        set np-acceleration enable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set natip 0.0.0.0 0.0.0.0
+        set match-vip enable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+--More--                  set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set send-deny-packet disable
+    next
+    edit 19
+        set status enable
+        set name "Accept_SwitchCore_To_Internet"
+        set uuid 6ab039f2-31ad-51f1-f628-8e5bfa974ba7
+        set srcintf "LAG_Switch02"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+--More--                  set ztna-status disable
+        set srcaddr "MGMT_SwtichCore02"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status disable
+        set inspection-mode flow
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "no-inspection"
+--More--                  set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+--More--                  set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 12
+        set status enable
+        set name "Allow_Student_T2_To_Internet"
+        set uuid c1d4b5f2-b08c-51f0-b371-ebc236774295
+        set srcintf "LAG_Switch02"
+        set dstintf "LAG_Mikrotik"
+--More--                  set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Wifi_Student_T2"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+--More--                  set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "Deny_Student"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+--More--                  set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+--More--                  set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 13
+        set status enable
+        set name "Allow_Staff_T2_To_Internet"
+        set uuid eb987d4c-b08c-51f0-14f4-d0a68e33db63
+        set srcintf "LAG_Switch02"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Wifi_Staff_T2"
+--More--                  set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+--More--                  set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+--More--                  set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+--More--                  set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 14
+        set status enable
+        set name "Allow_Device_T2_To_Internet"
+        set uuid 420aba72-b08e-51f0-b406-febefd9e83de
+        set srcintf "LAG_Switch02"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Mgmt_T2"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+--More--                  set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile ''
+        set dnsfilter-profile ''
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+--More--                  set ips-sensor ''
+        set application-list ''
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+--More--                  set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+--More--              next
+    edit 2
+        set status enable
+        set name "Allow _Building02_ To_Internet"
+        set uuid 9926a890-769e-51f0-675c-6004a7bf2af2
+        set srcintf "LAG_Switch02"
+        set dstintf "LAG_Mikrotik"
+        set action deny
+        set ztna-status disable
+        set srcaddr "all"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+--More--                  set tos-mask 0x00
+        set anti-replay enable
+        set logtraffic disable
+        set logtraffic-start disable
+        set np-acceleration enable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set natip 0.0.0.0 0.0.0.0
+        set match-vip enable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+--More--                  set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set send-deny-packet disable
+    next
+    edit 18
+        set status enable
+        set name "Allow_Student_T2_To_Server_Camera"
+        set uuid 091ec4a0-b60c-51f0-1ff4-c59b267a55b6
+        set srcintf "LAG_Switch02"
+        set dstintf "LAG_Switch01"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "Wifi_Student_T2"
+        set dstaddr "Server_Camera_AI"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+--More--                  set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+--More--                  set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+--More--                  set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+--More--                  set per-ip-shaper ''
+    next
+    edit 3
+        set status enable
+        set name "Allow_Building2_to_Building1"
+        set uuid dded8d70-79ed-51f0-3b23-2fdffb4368ef
+        set srcintf "LAG_Switch02"
+        set dstintf "LAG_Switch01"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "all"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+--More--                  set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+--More--                  set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+--More--                  set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 4
+        set status enable
+        set name "Allow_Building1_to_Building2"
+--More--                  set uuid e513d6d6-79ed-51f0-edc6-d4be85ee5da2
+        set srcintf "LAG_Switch01"
+        set dstintf "LAG_Switch02"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "all"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+--More--                  set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+--More--                  set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments " (Reverse of Allow_Building2_to_Building1)"
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+--More--                  set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 5
+        set status enable
+        set name "Deny_Internet_Building01"
+        set uuid 1d9bb65a-7a51-51f0-cbb4-e8d68d6bbd85
+        set srcintf "LAG_Mikrotik"
+        set dstintf "LAG_Switch01"
+        set action accept
+        set nat64 disable
+--More--                  set nat46 disable
+        set ztna-status disable
+        set srcaddr "all"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+--More--                  set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic all
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+--More--                  set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+--More--                  set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 6
+        set status enable
+        set name "Deny_Internet_To_Building02"
+        set uuid 813490a6-7a51-51f0-a07a-aac5849b1897
+        set srcintf "LAG_Mikrotik"
+        set dstintf "LAG_Switch02"
+        set action accept
+        set nat64 disable
+        set nat46 disable
+        set ztna-status disable
+        set srcaddr "all"
+        set dstaddr "all"
+        set internet-service disable
+--More--                  set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+--More--                  set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic all
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat disable
+        set pcp-inbound disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+--More--                  set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments ''
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+--More--                  set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 7
+        set status enable
+        set name "vpn_vpnhsb_remote_0"
+        set uuid 545b20f0-8ad1-51f0-c717-2feac3017ca2
+        set srcintf "vpnhsb"
+        set dstintf "LAG_Mikrotik"
+        set action accept
+        set ztna-status disable
+        set srcaddr "vpnhsb_range"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+--More--                  set schedule-timeout disable
+        set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+--More--                  set sctp-filter-profile ''
+        set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat enable
+        set pcp-outbound disable
+        set pcp-inbound disable
+        set permit-any-host disable
+        set permit-stun-host disable
+        set fixedport disable
+        set port-preserve enable
+        set ippool disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+--More--                  set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments "VPN: vpnhsb (Created by VPN wizard)"
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+--More--                  set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+    next
+    edit 8
+        set status enable
+        set name "vpn_vpnhsb_remote_1"
+        set uuid 545d0910-8ad1-51f0-c089-671c936f289e
+        set srcintf "vpnhsb"
+        set dstintf "LAG_Switch01"
+        set action accept
+        set ztna-status disable
+        set srcaddr "vpnhsb_range"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+--More--                  set policy-expiry disable
+        set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+--More--                  set diameter-filter-profile ''
+        set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat enable
+        set pcp-outbound disable
+        set pcp-inbound disable
+        set permit-any-host disable
+        set permit-stun-host disable
+        set fixedport disable
+        set port-preserve enable
+        set ippool disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+--More--                  set natip 0.0.0.0 0.0.0.0
+        set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments "VPN: vpnhsb (Created by VPN wizard)"
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+--More--                  set per-ip-shaper ''
+    next
+    edit 9
+        set status enable
+        set name "vpn_vpnhsb_remote_2"
+        set uuid 545e6544-8ad1-51f0-08e5-d4ca48bee1fc
+        set srcintf "vpnhsb"
+        set dstintf "LAG_Switch02"
+        set action accept
+        set ztna-status disable
+        set srcaddr "vpnhsb_range"
+        set dstaddr "all"
+        set internet-service disable
+        set internet-service-src disable
+        unset reputation-minimum
+        set internet-service6 disable
+        set internet-service6-src disable
+        unset reputation-minimum6
+        set rtp-nat disable
+        set schedule "always"
+        set schedule-timeout disable
+        set policy-expiry disable
+--More--                  set service "ALL"
+        set tos-mask 0x00
+        set anti-replay enable
+        set dynamic-shaping disable
+        set passive-wan-health-measurement disable
+        set utm-status enable
+        set inspection-mode flow
+        set profile-type single
+        set profile-protocol-options "default"
+        set ssl-ssh-profile "certificate-inspection"
+        set av-profile "default"
+        set webfilter-profile "default"
+        set dnsfilter-profile "default"
+        set emailfilter-profile ''
+        set dlp-profile ''
+        set file-filter-profile ''
+        set ips-sensor ''
+        set application-list "default"
+        set voip-profile ''
+        set ips-voip-filter ''
+        set sctp-filter-profile ''
+        set diameter-filter-profile ''
+--More--                  set virtual-patch-profile ''
+        set logtraffic utm
+        set logtraffic-start disable
+        set capture-packet disable
+        set auto-asic-offload enable
+        set np-acceleration enable
+        set nat enable
+        set pcp-outbound disable
+        set pcp-inbound disable
+        set permit-any-host disable
+        set permit-stun-host disable
+        set fixedport disable
+        set port-preserve enable
+        set ippool disable
+        set session-ttl 0
+        set vlan-cos-fwd 255
+        set vlan-cos-rev 255
+        set fec disable
+        set wccp disable
+        set disclaimer disable
+        set email-collect disable
+        set natip 0.0.0.0 0.0.0.0
+--More--                  set diffserv-copy disable
+        set diffserv-forward disable
+        set diffserv-reverse disable
+        set tcp-mss-sender 0
+        set tcp-mss-receiver 0
+        set comments "VPN: vpnhsb (Created by VPN wizard)"
+        set block-notification disable
+        set replacemsg-override-group ''
+        set srcaddr-negate disable
+        set srcaddr6-negate disable
+        set dstaddr-negate disable
+        set dstaddr6-negate disable
+        set service-negate disable
+        set timeout-send-rst disable
+        set captive-portal-exempt disable
+        set dsri disable
+        set radius-mac-auth-bypass disable
+        set delay-tcp-npu-session disable
+        unset vlan-filter
+        set traffic-shaper ''
+        set traffic-shaper-reverse ''
+        set per-ip-shaper ''
+--More--              next
+end
+
+FortiGate-200F # 
+
+--- CMD: show full-configuration vpn ipsec phase1-interface ---
+show full-configuration vpn ipsec phase1-interface
+config vpn ipsec phase1-interface
+    edit "vpnhsb"
+        set type dynamic
+        set interface "LAG_Mikrotik"
+        set ip-version 4
+        set ike-version 1
+        set local-gw 0.0.0.0
+        set keylife 86400
+        set authmethod psk
+        set mode aggressive
+        set peertype any
+        set monitor-min 0
+        set net-device disable
+        set exchange-interface-ip disable
+        set aggregate-member disable
+        set packet-redistribution disable
+        set mode-cfg enable
+        set ipv4-dns-server1 8.8.8.8
+        set ipv4-dns-server2 0.0.0.0
+        set ipv4-dns-server3 0.0.0.0
+        set ipv4-wins-server1 0.0.0.0
+        set ipv4-wins-server2 0.0.0.0
+--More--                  set ipv6-dns-server1 ::
+        set ipv6-dns-server2 ::
+        set ipv6-dns-server3 ::
+        set proposal aes128-sha256 aes256-sha256 aes128-sha1 aes256-sha1
+        set add-route enable
+        set localid ''
+        set localid-type auto
+        set negotiate-timeout 30
+        set fragmentation enable
+        set ip-fragmentation post-encapsulation
+        set dpd on-demand
+        set comments "VPN: vpnhsb (Created by VPN wizard)"
+        set npu-offload enable
+        set dhgrp 14 5
+        set suite-b disable
+        set wizard-type dialup-forticlient
+        set xauthtype auto
+        set reauth disable
+        set authusrgrp "VPN"
+        set idle-timeout disable
+        set ha-sync-esp-seqno enable
+        set fgsp-sync disable
+--More--                  set inbound-dscp-copy disable
+        set auto-discovery-sender disable
+        set auto-discovery-receiver disable
+        set auto-discovery-forwarder disable
+        set encapsulation none
+        set nattraversal enable
+        set rekey enable
+        set enforce-unique-id disable
+        set fec-egress disable
+        set fec-ingress disable
+        set link-cost 0
+        set exchange-fgt-device-id disable
+        set ems-sn-check disable
+        set qkd disable
+        set default-gw 0.0.0.0
+        set default-gw-priority 0
+        set assign-ip enable
+        set assign-ip-from range
+        set ipv4-start-ip 192.168.99.10
+        set ipv4-end-ip 192.168.99.100
+        set ipv4-netmask 255.255.255.255
+        set dns-mode manual
+--More--                  set ipv4-split-include "vpnhsb_split"
+        set split-include-service ''
+        set ipv6-start-ip ::
+        set ipv6-end-ip ::
+        set ipv6-prefix 128
+        set ipv6-split-include ''
+        set ip-delay-interval 0
+        set unity-support enable
+        set domain ''
+        set banner ''
+        set include-local-lan disable
+        set ipv4-split-exclude ''
+        set ipv6-split-exclude ''
+        set save-password enable
+        set client-auto-negotiate disable
+        set client-keep-alive disable
+        set psksecret ENC QQceiAehtvW7bISwQphQf2SBb7Kw6FgRtjLUnWTkOZ+CcKXwXQCQgc8uSCEdSZuF0qBwcLXW2bxzvtNrTN0Oe4Z9JYIFeOujRQ6VK9yg7OY02NsdZtTQTsyUmpOfqxIemIv04RcAIvxDJFo2wjpMjX3BAakwDfStU8tGR3TE8QVIsqoMY1ElUtuFjo6loO9qSMZSDVlmMjY3dkVA
+        set keepalive 10
+        set distance 15
+        set priority 1
+--More--                  set dpd-retrycount 3
+        set dpd-retryinterval 20
+    next
+end
+
+FortiGate-200F # 
+
+--- CMD: show full-configuration vpn ipsec phase2-interface ---
+show full-configuration vpn ipsec phase2-interface
+config vpn ipsec phase2-interface
+    edit "vpnhsb"
+        set phase1name "vpnhsb"
+        set proposal aes128-sha1 aes256-sha1 aes128-sha256 aes256-sha256 aes128gcm aes256gcm chacha20poly1305
+        set pfs enable
+        set ipv4-df disable
+        set dhgrp 14 5
+        set replay enable
+        set keepalive disable
+        set add-route phase1
+        set inbound-dscp-copy phase1
+        set auto-discovery-sender phase1
+        set auto-discovery-forwarder phase1
+        set keylife-type seconds
+        set single-source disable
+        set route-overlap use-new
+        set encapsulation tunnel-mode
+        set comments "VPN: vpnhsb (Created by VPN wizard)"
+        set diffserv disable
+        set protocol 0
+        set src-addr-type subnet
+--More--                  set src-port 0
+        set dst-addr-type subnet
+        set dst-port 0
+        set keylifeseconds 43200
+        set src-subnet 0.0.0.0 0.0.0.0
+        set dst-subnet 0.0.0.0 0.0.0.0
+    next
+end
+
+FortiGate-200F # 
+
+--- CMD: show full-configuration system dns ---
+show full-configuration system dns
+config system dns
+    set primary 96.45.45.45
+    set secondary 96.45.46.46
+    set protocol cleartext
+    set ssl-certificate "Fortinet_Factory"
+    set ip6-primary ::
+    set ip6-secondary ::
+    set timeout 5
+    set retry 2
+    set dns-cache-limit 5000
+    set dns-cache-ttl 1800
+    set cache-notfound-responses disable
+    set source-ip 0.0.0.0
+    set interface-select-method auto
+    set server-select-method least-rtt
+    set alt-primary 0.0.0.0
+    set alt-secondary 0.0.0.0
+    set log disable
+    set fqdn-cache-ttl 0
+    set fqdn-max-refresh 3600
+    set fqdn-min-refresh 60
+end
+
+FortiGate-200F # 
+
+--- CMD: show full-configuration system ntp ---
+show full-configuration system ntp
+config system ntp
+    set ntpsync enable
+    set type fortiguard
+    set syncinterval 60
+    set source-ip 0.0.0.0
+    set source-ip6 ::
+    set server-mode enable
+    set authentication disable
+    set interface "fortilink"
+end
+
+FortiGate-200F # 
+
+--- CMD: show full-configuration log syslogd setting ---
+show full-configuration log syslogd setting
+config log syslogd setting
+    set status disable
+end
+
+FortiGate-200F # 

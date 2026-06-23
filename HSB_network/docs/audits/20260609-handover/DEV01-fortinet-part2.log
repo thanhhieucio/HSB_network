@@ -1,0 +1,405 @@
+Connecting to fortinet (192.168.1.1:22) as admin [type=fortinet] ...
+--- BANNER ---
+FortiGate-200F # 
+
+--- CMD: get router info routing-table all ---
+get router info routing-table all
+Codes: K - kernel, C - connected, S - static, R - RIP, B - BGP
+       O - OSPF, IA - OSPF inter area
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, L1 - IS-IS level-1, L2 - IS-IS level-2, ia - IS-IS inter area
+       V - BGP VPNv4
+       * - candidate default
+
+Routing table for VRF=0
+S*      0.0.0.0/0 [10/0] via 192.168.100.1, LAG_Mikrotik, [1/0]
+S       10.0.0.0/16 [10/0] via 192.168.1.2, LAG_Switch01, [1/0]
+S       10.0.16.0/20 [10/0] via 192.168.2.2, LAG_Switch02, [1/0]
+S       10.0.99.0/24 [10/0] via 192.168.2.2, LAG_Switch02, [1/0]
+S       10.10.0.0/16 [10/0] via 192.168.1.2, LAG_Switch01, [1/0]
+C       169.254.1.1/32 is directly connected, vpnhsb
+S       172.16.0.0/16 [10/0] via 192.168.1.2, LAG_Switch01, [1/0]
+C       192.168.1.0/24 is directly connected, LAG_Switch01
+C       192.168.2.0/24 is directly connected, LAG_Switch02
+C       192.168.100.0/30 is directly connected, LAG_Mikrotik
+
+
+FortiGate-200F # 
+
+--- CMD: diagnose sys link-monitor status ---
+diagnose sys link-monitor status
+
+FortiGate-200F # 
+
+--- CMD: show system snmp sysinfo ---
+show system snmp sysinfo
+config system snmp sysinfo
+end
+
+FortiGate-200F # 
+
+--- CMD: show system admin ---
+show system admin
+config system admin
+    edit "admin"
+        set trusthost1 10.0.0.0 255.255.0.0
+        set trusthost2 192.168.1.0 255.255.255.0
+        set trusthost3 192.168.100.0 255.255.255.252
+        set accprofile "super_admin"
+        set vdom "root"
+        set password ENC PB2uPLU6ASvfqGfGBJbWk54qc5GFQk/3EQqWGB7VkzIfvd4GtSXl+HXbE0IXLZ2CjEqjzvl2GYeZWDjdublVqHzb2olUvW+FKKCQ/W6vJ4Hq8g=
+    next
+end
+
+FortiGate-200F # 
+
+--- CMD: diagnose autoupdate versions ---
+diagnose autoupdate versions
+
+AV Engine
+---------
+Version: 7.00049 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Thu Dec 11 18:40:00 2025
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Virus Definitions
+---------
+Version: 93.07325 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Tue Jun  9 05:02:04 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Extended set
+---------
+Version: 93.07325 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Tue Jun  9 05:02:04 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Mobile Malware Definitions
+---------
+Version: 93.07325 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Tue Jun  9 05:02:04 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+IPS Attack Engine
+---------
+Version: 7.00604 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Mon Jun  8 15:29:04 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Attack Definitions
+---------
+Version: 6.00741 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Tue Dec  1 02:30:00 2015
+Last Update Attempt: n/a
+Result: Updates Installed
+
+Attack Extended Definitions
+---------
+Version: 6.00741 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Tue Dec  1 02:30:00 2015
+Last Update Attempt: n/a
+Result: Updates Installed
+
+Application Definitions
+---------
+Version: 36.00231 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Thu Jun  4 23:57:04 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+OT Threat Definitions
+---------
+Version: 6.00741 signed
+Contract Expiry Date: n/a
+Last Updated using manual update on Tue Dec  1 02:30:00 2015
+Last Update Attempt: n/a
+Result: Updates Installed
+
+FMWP Definitions
+---------
+Version: 26.00050 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Wed May 20 00:00:00 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+IPS Malicious URL Database
+---------
+Version: 1.00001 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Thu Jan  1 01:01:00 2015
+Last Update Attempt: n/a
+Result: Updates Installed
+
+IoT Detect Definitions
+---------
+Version: 0.00000 signed
+Contract Expiry Date: n/a
+Last Updated using manual update on Wed Aug 17 17:31:00 2022
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: Unauthorized
+
+OT Detect Definitions
+---------
+Version: 0.00000
+Contract Expiry Date: n/a
+Last Updated using manual update on Mon Jan  1 00:00:00 2001
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: Unauthorized
+
+OT Patch Definitions
+---------
+Version: 0.00000
+Contract Expiry Date: n/a
+Last Updated using manual update on Mon Jan  1 00:00:00 2001
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: Unauthorized
+
+Flow-based Virus Definitions
+---------
+Version: 93.07325 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Tue Jun  9 05:02:04 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Botnet Domain Database
+---------
+Version: 3.01604 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Tue Jun  9 02:01:49 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Proxy Attack Definitions
+---------
+Version: 6.00741 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Tue Dec  1 02:30:00 2015
+Last Update Attempt: n/a
+Result: Updates Installed
+
+Proxy Attack Extended Definitions
+---------
+Version: 6.00741 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Tue Dec  1 02:30:00 2015
+Last Update Attempt: n/a
+Result: Updates Installed
+
+Proxy Application Definitions
+---------
+Version: 36.00231 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Mon Jun  8 15:33:25 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Internet-service Full Database
+---------
+Version: 7.04451 signed
+Contract Expiry Date: n/a
+Last Updated using manual update on Fri Jun  5 11:44:00 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Device and OS Identifications
+---------
+Version: 1.00203
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Tue Jun  2 01:32:02 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+URL Allow list
+---------
+Version: 4.00979
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Mon Jun  8 16:51:10 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+DLP Signatures
+---------
+Version: 0.00000
+Contract Expiry Date: n/a
+Last Updated using manual update on Mon Jan  1 00:00:00 2001
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: Unauthorized
+
+IP Geography DB
+---------
+Version: 3.00335 signed
+Contract Expiry Date: n/a
+Last Updated using manual update on Tue Jun  2 06:00:00 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Certificate Bundle
+---------
+Version: 1.00064
+Contract Expiry Date: n/a
+Last Updated using manual update on Thu May 14 14:00:00 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Malicious Certificate DB
+---------
+Version: 1.00590
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Sat Jun  6 02:27:03 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Mac Address Database
+---------
+Version: 1.00326
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Wed Jun  3 04:32:03 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+AntiPhish Pattern DB
+---------
+Version: 1.00019
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Tue Jan 13 06:43:04 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+AI/Machine Learning Malware Detection Model
+---------
+Version: 4.04421 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Tue Jun  9 05:02:04 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+ICDB Database
+---------
+Version: 1.00051 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using scheduled update on Wed Sep 10 01:41:06 2025
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Inline CASB Database
+---------
+Version: 1.00010 signed
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Mon Jun  8 16:51:10 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+Modem List
+---------
+Version: 0.000
+
+Timezone Database
+---------
+Version: 1.012
+
+Security Rating Data Package
+---------
+Version: 5.00058
+Contract Expiry Date: Mon Aug 17 2026
+Last Updated using manual update on Mon Jun  8 15:33:25 2026
+Last Update Attempt: Tue Jun  9 07:02:09 2026
+Result: No Updates
+
+FDS Address
+---------
+173.243.129.6:443
+
+
+FortiGate-200F # 
+
+--- CMD: diagnose autoupdate status ---
+diagnose autoupdate status
+FDN availability:  available at Tue Jun  9 07:47:15 2026
+                   last successful time: Tue Jun  9 07:47:15 2026
+Scheduled update: enable
+Virus definitions update: enable
+IPS definitions update: enable
+Web proxy tunneling: disable
+DLP Signature status:
+	DLP signature json file not found.
+
+FortiGate-200F # 
+
+--- CMD: get system fortiguard ---
+get system fortiguard
+fortiguard-anycast  : enable 
+fortiguard-anycast-source: fortinet 
+protocol            : https 
+port                : 443 
+load-balance-servers: 1
+auto-join-forticloud: enable 
+update-server-location: automatic 
+sandbox-region      : 
+update-ffdb         : enable 
+update-uwdb         : enable 
+update-dldb         : enable 
+update-extdb        : enable 
+update-build-proxy  : enable 
+vdom                : 
+auto-firmware-upgrade: disable 
+auto-firmware-upgrade-day: 
+auto-firmware-upgrade-delay: 3
+auto-firmware-upgrade-start-hour: 1
+auto-firmware-upgrade-end-hour: 4
+FDS-license-expiring-days: 15
+antispam-force-off  : disable 
+antispam-cache      : enable 
+--More--          antispam-cache-ttl  : 1800
+antispam-cache-mpermille: 1
+antispam-license    : Contract
+antispam-expiration : Mon Aug 17 2026
+antispam-timeout    : 7
+outbreak-prevention-force-off: disable 
+outbreak-prevention-cache: enable 
+outbreak-prevention-cache-ttl: 300
+outbreak-prevention-cache-mpermille: 1
+outbreak-prevention-license: Contract
+outbreak-prevention-expiration: Mon Aug 17 2026
+outbreak-prevention-timeout: 7
+webfilter-force-off : disable 
+webfilter-cache     : enable 
+webfilter-cache-ttl : 3600
+webfilter-license   : Contract
+webfilter-expiration: Mon Aug 17 2026
+webfilter-timeout   : 15
+anycast-sdns-server-ip: 0.0.0.0
+anycast-sdns-server-port: 853
+sdns-options        : 
+source-ip           : 0.0.0.0
+--More--          source-ip6          : ::
+proxy-server-ip     : 
+proxy-server-port   : 0
+proxy-username      : 
+proxy-password      : * 
+ddns-server-ip      : 0.0.0.0
+ddns-server-ip6     : ::
+ddns-server-port    : 443
+interface-select-method: auto 
+
+FortiGate-200F # 
+
+--- CMD: execute log filter category event ---
+execute log filter category event
+
+FortiGate-200F # 

@@ -1,0 +1,9 @@
+config firewall policy
+edit 100
+set dstaddr "wc-firestore-goog" "wc-googleapis"
+next
+end
+config firewall addrgrp
+delete "grp-firebase-firestore"
+end
+show firewall policy 100

@@ -1,0 +1,680 @@
+Connecting to fortinet (192.168.1.1:22) as admin [type=fortinet] ...
+--- BANNER ---
+FortiGate-200F # 
+
+--- CMD: get system status ---
+get system status
+Version: FortiGate-200F v7.4.12,build2902,260505 (GA.M)
+First GA patch build date: 230509
+Current Security Level: High
+Firmware Signature: certified
+Virus-DB: 93.07325(2026-06-08 13:31)
+Extended DB: 93.07325(2026-06-08 13:31)
+AV AI/ML Model: 4.04421(2026-06-08 13:45)
+IPS-DB: 6.00741(2015-12-01 02:30)
+IPS-ETDB: 6.00741(2015-12-01 02:30)
+APP-DB: 36.00231(2026-06-03 23:47)
+Proxy-IPS-DB: 6.00741(2015-12-01 02:30)
+Proxy-IPS-ETDB: 6.00741(2015-12-01 02:30)
+Proxy-APP-DB: 36.00231(2026-06-03 23:47)
+FMWP-DB: 26.00050(2026-05-15 10:48)
+IPS Malicious URL Database: 1.00001(2015-01-01 01:01)
+IoT-Detect: 0.00000(2022-08-17 17:31)
+OT-Detect-DB: 0.00000(2001-01-01 00:00)
+OT-Patch-DB: 0.00000(2001-01-01 00:00)
+OT-Threat-DB: 6.00741(2015-12-01 02:30)
+IPS-Engine: 7.00604(2026-04-13 22:28)
+Serial-Number: FG200FT924910234
+BIOS version: 05000102
+--More--          System Part-Number: P25129-07
+Log hard disk: Not available
+Hostname: FortiGate-200F
+Private Encryption: Disable
+Operation Mode: NAT
+Current virtual domain: root
+Max number of virtual domains: 10
+Virtual domains status: 1 in NAT mode, 0 in TP mode
+Virtual domain configuration: disable
+FIPS-CC mode: disable
+Current HA mode: standalone
+Branch point: 2902
+Release Version Information: GA
+FortiOS x86-64: Yes
+System time: Tue Jun  9 07:46:57 2026
+Last reboot reason: warm reboot
+
+FortiGate-200F # 
+
+--- CMD: get system performance status ---
+get system performance status
+CPU states: 2% user 0% system 0% nice 98% idle 0% iowait 0% irq 0% softirq
+CPU0 states: 17% user 0% system 0% nice 83% idle 0% iowait 0% irq 0% softirq
+CPU1 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+CPU2 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+CPU3 states: 1% user 0% system 0% nice 99% idle 0% iowait 0% irq 0% softirq
+CPU4 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+CPU5 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+CPU6 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+CPU7 states: 0% user 0% system 0% nice 100% idle 0% iowait 0% irq 0% softirq
+Memory: 8186824k total, 3478648k used (42.5%), 4296848k free (52.5%), 411328k freeable (5.0%)
+Average network usage: 48404 / 48356 kbps in 1 minute, 42684 / 42636 kbps in 10 minutes, 43637 / 43630 kbps in 30 minutes
+Maximal network usage: 73125 / 73153 kbps in 1 minute, 113001 / 112374 kbps in 10 minutes, 1014588 / 1014580 kbps in 30 minutes
+Average sessions: 9643 sessions in 1 minute, 8377 sessions in 10 minutes, 6761 sessions in 30 minutes
+Maximal sessions: 9835 sessions in 1 minute, 12227 sessions in 10 minutes, 12227 sessions in 30 minutes
+Average session setup rate: 89 sessions per second in last 1 minute, 78 sessions per second in last 10 minutes, 67 sessions per second in last 30 minutes
+Maximal session setup rate: 211 sessions per second in last 1 minute, 397 sessions per second in last 10 minutes, 397 sessions per second in last 30 minutes
+--More--          Average NPU sessions: 2478 sessions in last 1 minute, 2990 sessions in last 10 minutes, 2409 sessions in last 30 minutes
+Maximal NPU sessions: 2612 sessions in last 1 minute, 5226 sessions in last 10 minutes, 5379 sessions in last 30 minutes
+Average nTurbo sessions: 1372 sessions in last 1 minute, 1921 sessions in last 10 minutes, 1508 sessions in last 30 minutes
+Maximal nTurbo sessions: 1498 sessions in last 1 minute, 4103 sessions in last 10 minutes, 4425 sessions in last 30 minutes
+Virus caught: 0 total in 1 minute
+IPS attacks blocked: 0 total in 1 minute
+Uptime: 0 days,  15 hours,  2 minutes
+
+FortiGate-200F # 
+
+--- CMD: get hardware status ---
+get hardware status
+Model name: FortiGate-200F
+ASIC version: CP9
+ASIC SRAM: 64M
+CPU: Intel(R) Xeon(R) CPU D-1627 @ 2.90GHz
+Number of CPUs: 8
+RAM: 7994 MB
+Compact Flash: 28738 MB /dev/sda
+Hard disk: not available
+USB Flash: not available
+Network Card chipset: Intel(R) Gigabit Ethernet Linux Driver (rev.0003)
+Network Card chipset: FortiASIC NP6XLITE Adapter (rev.)
+
+FortiGate-200F # 
+
+--- CMD: diagnose hardware sysinfo memory ---
+diagnose hardware sysinfo memory
+MemTotal:        8186824 kB
+MemFree:         4295732 kB
+Buffers:            7108 kB
+Cached:           805484 kB
+SwapCached:            0 kB
+Active:          1770764 kB
+Inactive:         239516 kB
+Active(anon):    1386212 kB
+Inactive(anon):   131216 kB
+Active(file):     384552 kB
+Inactive(file):   108300 kB
+Unevictable:       60936 kB
+Mlocked:           60936 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:       1258764 kB
+Mapped:           229636 kB
+Shmem:            298416 kB
+Slab:             131940 kB
+SReclaimable:      13260 kB
+SUnreclaim:       118680 kB
+KernelStack:        5184 kB
+PageTables:        55768 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     4092388 kB
+Committed_AS:   13327744 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:      194560 kB
+VmallocChunk:   34359497640 kB
+HugePages_Total:       1
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+DirectMap4k:        8192 kB
+DirectMap2M:     8380416 kB
+
+FortiGate-200F # 
+
+--- CMD: diagnose hardware sysinfo conserve ---
+diagnose hardware sysinfo conserve
+memory conserve mode:                        off
+total RAM:                                         7994 MB
+memory used:                                       3399 MB   42% of total RAM
+memory freeable:                                    401 MB    5% of total RAM
+memory used + freeable threshold extreme:          7595 MB   95% of total RAM
+memory used threshold red:                         7035 MB   88% of total RAM
+memory used threshold green:                       6555 MB   82% of total RAM
+
+FortiGate-200F # 
+
+--- CMD: get system ha status ---
+get system ha status
+HA Health Status: OK
+Model: FortiGate-200F
+Mode: Standalone
+Group Name: 
+Group ID: 0
+Debug: 0
+Cluster Uptime: 0 days 0h:0m:0s
+Cluster state change time: N/A
+ses_pickup: disable
+override: disable
+System Usage stats:
+HBDEV stats:
+number of member: 0
+number of vcluster: 0
+
+FortiGate-200F # 
+
+--- CMD: show system interface ---
+show system interface
+config system interface
+    edit "mgmt"
+        set vdom "root"
+        set ip 192.168.10.99 255.255.255.0
+        set allowaccess ping https ssh
+        set type physical
+        set dedicated-to management
+        set role lan
+        set snmp-index 1
+    next
+    edit "ha"
+        set vdom "root"
+        set type physical
+        set snmp-index 2
+    next
+    edit "port1"
+        set vdom "root"
+        set type physical
+        set snmp-index 3
+    next
+    edit "port2"
+        set vdom "root"
+--More--                  set type physical
+        set snmp-index 4
+    next
+    edit "port3"
+        set vdom "root"
+        set type physical
+        set snmp-index 5
+    next
+    edit "port4"
+        set vdom "root"
+        set type physical
+        set snmp-index 6
+    next
+    edit "port5"
+        set vdom "root"
+        set type physical
+        set snmp-index 7
+    next
+    edit "port6"
+        set vdom "root"
+        set type physical
+        set snmp-index 8
+--More--              next
+    edit "port7"
+        set vdom "root"
+        set type physical
+        set snmp-index 9
+    next
+    edit "port8"
+        set vdom "root"
+        set type physical
+        set snmp-index 10
+    next
+    edit "port9"
+        set vdom "root"
+        set type physical
+        set snmp-index 11
+    next
+    edit "port10"
+        set vdom "root"
+        set type physical
+        set snmp-index 12
+    next
+    edit "port11"
+--More--                  set vdom "root"
+        set type physical
+        set snmp-index 13
+    next
+    edit "port12"
+        set vdom "root"
+        set type physical
+        set snmp-index 14
+    next
+    edit "port13"
+        set vdom "root"
+        set type physical
+        set snmp-index 15
+    next
+    edit "port14"
+        set vdom "root"
+        set type physical
+        set snmp-index 16
+    next
+    edit "port15"
+        set vdom "root"
+        set type physical
+--More--                  set snmp-index 17
+    next
+    edit "port16"
+        set vdom "root"
+        set type physical
+        set snmp-index 18
+    next
+    edit "port17"
+        set vdom "root"
+        set type physical
+        set snmp-index 19
+    next
+    edit "port18"
+        set vdom "root"
+        set type physical
+        set snmp-index 20
+    next
+    edit "port19"
+        set vdom "root"
+        set type physical
+        set snmp-index 21
+    next
+--More--              edit "port20"
+        set vdom "root"
+        set type physical
+        set snmp-index 22
+    next
+    edit "port21"
+        set vdom "root"
+        set type physical
+        set snmp-index 23
+    next
+    edit "port22"
+        set vdom "root"
+        set type physical
+        set snmp-index 24
+    next
+    edit "port23"
+        set vdom "root"
+        set type physical
+        set snmp-index 25
+    next
+    edit "port24"
+        set vdom "root"
+--More--                  set type physical
+        set snmp-index 26
+    next
+    edit "x1"
+        set vdom "root"
+        set type physical
+        set mediatype sr-lr
+        set snmp-index 27
+        set speed 10000full
+    next
+    edit "x2"
+        set vdom "root"
+        set type physical
+        set mediatype sr-lr
+        set snmp-index 28
+        set speed 10000full
+    next
+    edit "x3"
+        set vdom "root"
+        set type physical
+        set mediatype sr-lr
+        set snmp-index 29
+--More--                  set speed 10000full
+    next
+    edit "x4"
+        set vdom "root"
+        set type physical
+        set mediatype sr-lr
+        set snmp-index 30
+        set speed 10000full
+    next
+    edit "modem"
+        set vdom "root"
+        set mode pppoe
+        set status down
+        set type physical
+        set snmp-index 31
+    next
+    edit "naf.root"
+        set vdom "root"
+        set type tunnel
+        set src-check disable
+        set snmp-index 32
+    next
+--More--              edit "l2t.root"
+        set vdom "root"
+        set type tunnel
+        set snmp-index 33
+    next
+    edit "ssl.root"
+        set vdom "root"
+        set type tunnel
+        set alias "SSL VPN interface"
+        set snmp-index 34
+    next
+    edit "lan"
+        set vdom "root"
+        set ip 192.168.200.99 255.255.255.0
+        set allowaccess ping https ssh fabric
+        set type hard-switch
+        set stp enable
+        set role lan
+        set snmp-index 35
+    next
+    edit "fortilink"
+        set vdom "root"
+--More--                  set fortilink enable
+        set ip 10.255.1.1 255.255.255.0
+        set allowaccess ping fabric
+        set type aggregate
+        set member "x3" "x4"
+        set lldp-reception enable
+        set lldp-transmission enable
+        set snmp-index 36
+    next
+    edit "LAG_Mikrotik"
+        set vdom "root"
+        set ip 192.168.100.2 255.255.255.252
+        set allowaccess ping
+        set type aggregate
+        set member "port1" "port2"
+        set alias "Connect Mikrotik"
+        set lldp-reception enable
+        set role wan
+        set snmp-index 37
+        set ip-managed-by-fortiipam disable
+    next
+    edit "LAG_Switch01"
+--More--                  set vdom "root"
+        set ip 192.168.1.1 255.255.255.0
+        set allowaccess ping https ssh snmp
+        set type aggregate
+        set member "port13" "port14"
+        set alias "Connect_Building_01"
+        set device-identification enable
+        set lldp-transmission enable
+        set role lan
+        set snmp-index 38
+        set ip-managed-by-fortiipam disable
+    next
+    edit "LAG_Switch02"
+        set vdom "root"
+        set ip 192.168.2.1 255.255.255.0
+        set allowaccess ping
+        set type aggregate
+        set member "port15" "port16"
+        set alias "Connect _Building_02"
+        set device-identification enable
+        set lldp-transmission enable
+        set role lan
+--More--                  set snmp-index 39
+        set ip-managed-by-fortiipam disable
+    next
+    edit "vpnhsb"
+        set vdom "root"
+        set ip 169.254.1.1 255.255.255.255
+        set allowaccess fabric
+        set type tunnel
+        set remote-ip 169.254.1.1 255.255.255.255
+        set snmp-index 40
+        set interface "LAG_Mikrotik"
+    next
+end
+
+FortiGate-200F # 
+
+--- CMD: get system interface physical ---
+get system interface physical
+== [onboard]
+	==[ha]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[mgmt]
+		mode: static
+		ip: 192.168.10.99 255.255.255.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port1]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: up
+--More--          		speed: 1000Mbps (Duplex: full)
+		FEC: none
+		FEC_cap: none
+	==[port2]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: up
+		speed: 1000Mbps (Duplex: full)
+		FEC: none
+		FEC_cap: none
+	==[port3]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port4]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+--More--          		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port5]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port6]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port7]
+--More--          		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port8]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port9]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+--More--          		FEC_cap: none
+	==[port10]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port11]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port12]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+--More--          		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port13]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: up
+		speed: 1000Mbps (Duplex: full)
+		FEC: none
+		FEC_cap: none
+	==[port14]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: up
+		speed: 1000Mbps (Duplex: full)
+		FEC: none
+		FEC_cap: none
+	==[port15]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+--More--          		ipv6: ::/0
+		status: up
+		speed: 1000Mbps (Duplex: full)
+		FEC: none
+		FEC_cap: none
+	==[port16]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: up
+		speed: 1000Mbps (Duplex: full)
+		FEC: none
+		FEC_cap: none
+	==[port17]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port18]
+--More--          		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port19]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port20]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+--More--          		FEC_cap: none
+	==[port21]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port22]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port23]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+--More--          		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[port24]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[x1]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[x2]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+--More--          		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[x3]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[x4]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+	==[modem]
+--More--          		mode: pppoe
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+		FEC_cap: none
+
+FortiGate-200F # 

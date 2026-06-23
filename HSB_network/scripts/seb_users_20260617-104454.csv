@@ -1,0 +1,4 @@
+﻿"srcip","request_cnt","last_seen","last_url","user_agent","cf_edge_ip","log_source"
+"119.17.206.186","39","2026-06-17 10:25:14","/","Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.205 SEB/3.9.0 (x64)","172.71.219.62","C:\inetpub\logs\LogFiles\W3SVC1\u_ex260617_x.log"
+"42.119.152.48","4","2026-06-17 09:45:54","/Sites3/DoLogin2.aspx","Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.205 SEB/3.9.0 (x64)","172.69.166.61","C:\inetpub\logs\LogFiles\W3SVC1\u_ex260617_x.log"
+"42.118.12.13","8","2026-06-17 09:45:35","/mathjax/fonts/HTML-CSS/TeX/woff/MathJax_Size1-Regular.woff","Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.6778.205 SEB/3.9.0 (x64)","172.69.166.61","C:\inetpub\logs\LogFiles\W3SVC1\u_ex260617_x.log"
